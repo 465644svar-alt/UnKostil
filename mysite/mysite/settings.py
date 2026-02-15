@@ -24,10 +24,16 @@ load_dotenv()
 # See https://docs.djangoproject.com/en/5.1/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-ji*@8ikl)mktj*od@=2abq&j^k39oaaprnm7*7qu6b*^5sc)-^'
+SECRET_KEY = os.getenv("SECRET_KEY")
+
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
+print("SECRET_KEY:", SECRET_KEY)
+
+
+API_KEY = os.getenv("API_KEY")
+
 
 ALLOWED_HOSTS = []
 
